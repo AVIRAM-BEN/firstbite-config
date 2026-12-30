@@ -1,6 +1,6 @@
 **First Bite Catering - Configuration**
 
-Centralized configuration repository for **First Bite**, a school lunch ordering platform.
+Centralized configuration testing repository for **First Bite**, a school lunch ordering platform.
 
 This repository stores publicly accessible JSON configuration data used by the First Bite website to manage school schedules, lunch menus, ordering restrictions, and availability.
 
@@ -9,12 +9,13 @@ This repository stores publicly accessible JSON configuration data used by the F
 ```text
 firstbite-config/
 ├── README.md
-└── firstbite-config.json
+└── Firstbite-config V1.json
+└── Firstbite-config V2.json
 ```
 
 **Configuration**
 
-The `firstbite-config.json` file contains:
+The base `Firstbite-config V1.json` file contains:
 
 **1. School Configuration**
 - School identifiers and names
@@ -74,9 +75,15 @@ Server-side validation is required before accepting orders or payments.
 
 **Project Status**
 
-**Development**
+**12/30/26 - Config Version Update - V2**
 
-The First Bite ordering interface and its JSON-driven configuration system are currently being integrated.
+  First Bite V2 (Firstbite-config V2.json) has been added! It has passed initial testing and lunch scenarios, and the version introduces an improved interface and a more structured lunch-ordering experience. The updated frontend system on site includes school selection, an interactive calendar, and date availability handling. The next phase focuses on testing through GitHub Pages, resolving potential issues, and preparing for further integration.
+
+  stay tuned!
+
+**12/29/26 - Development**
+
+  The First Bite ordering interface and its JSON-driven configuration system are currently being integrated.
 
 ---
 
