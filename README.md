@@ -1,0 +1,84 @@
+**First Bite Catering - Configuration**
+
+Centralized configuration repository for **First Bite**, a school lunch ordering platform.
+
+This repository stores publicly accessible JSON configuration data used by the First Bite website to manage school schedules, lunch menus, ordering restrictions, and availability.
+
+**📁 Repository Structure**
+
+```text
+firstbite-config/
+├── README.md
+└── firstbite-config.json
+```
+
+**Configuration**
+
+The `firstbite-config.json` file contains:
+
+**1. School Configuration**
+- School identifiers and names
+- School activation status
+- Available ordering weekdays
+- Holidays and school closures
+
+**2. Ordering Rules**
+- Minimum advance ordering requirements
+- Maximum advance ordering windows
+- School-specific ordering deadlines
+
+**3. Lunch Menus**
+- Daily menu themes
+- Food items and descriptions
+- Pricing in USD cents
+- Item availability
+- Allergen information
+
+**4. Menu Exceptions**
+- Date-specific menu adjustments
+- Item additions and removals
+- Reasons for menu modifications
+
+**Website Integration**
+
+The configuration is intended to be hosted through GitHub Pages and retrieved by the First Bite website using JavaScript.
+
+```javascript
+const response = await fetch(CONFIG_URL);
+const config = await response.json();
+```
+
+This allows configuration updates without modifying the website's underlying interface code.
+
+**Maintenance**
+
+To update the configuration:
+
+1. Open `firstbite-config.json`.
+2. Modify the required configuration values.
+3. Validate the JSON syntax.
+4. Commit the changes.
+5. Verify the updated configuration is accessible.
+
+**Security**
+
+This repository contains public configuration data only.
+
+Do not store:
+- Customer information
+- Payment credentials
+- API secrets
+- Private order records
+
+Server-side validation is required before accepting orders or payments.
+
+**Project Status**
+
+**Development**
+
+The First Bite ordering interface and its JSON-driven configuration system are currently being integrated.
+
+---
+
+**First Bite**  
+School Lunch Ordering Platform
