@@ -64,7 +64,7 @@ To update the configuration:
 
 This repository contains public configuration data only.
 
-Do not store:
+It Does not store:
 - Customer information
 - Payment credentials
 - API secrets
