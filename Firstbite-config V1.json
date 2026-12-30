@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "timezone": "America/Phoenix",
+  "menus": {
+    "monday": {
+      "theme": "Greek Day",
+      "items": [
+        {
+          "id": "chicken-gyro",
+          "name": "Chicken Gyro",
+          "description": "Grilled chicken in pita bread.",
+          "priceCents": 750,
+          "available": true,
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "id": "greek-salad",
+          "name": "Greek Salad",
+          "description": "Vegetables with feta cheese.",
+          "priceCents": 650,
+          "available": true,
+          "allergens": [
+            "milk"
+          ]
+        }
+      ]
+    },
+    "tuesday": {
+      "theme": "Italian Day",
+      "items": [
+        {
+          "id": "pasta-marinara",
+          "name": "Pasta Marinara",
+          "description": "Pasta with tomato sauce.",
+          "priceCents": 700,
+          "available": true,
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "id": "cheese-pizza",
+          "name": "Cheese Pizza",
+          "description": "Classic cheese pizza.",
+          "priceCents": 725,
+          "available": true,
+          "allergens": [
+            "milk",
+            "wheat"
+          ]
+        }
+      ]
+    },
+    "wednesday": {
+      "theme": "American Day",
+      "items": [
+        {
+          "id": "chicken-sandwich",
+          "name": "Chicken Sandwich",
+          "description": "Grilled chicken sandwich.",
+          "priceCents": 750,
+          "available": true,
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "id": "mac-and-cheese",
+          "name": "Mac and Cheese",
+          "description": "Macaroni with cheese sauce.",
+          "priceCents": 675,
+          "available": true,
+          "allergens": [
+            "milk",
+            "wheat"
+          ]
+        }
+      ]
+    },
+    "thursday": {
+      "theme": "Mexican Day",
+      "items": [
+        {
+          "id": "chicken-tacos",
+          "name": "Chicken Tacos",
+          "description": "Chicken tacos with vegetables.",
+          "priceCents": 750,
+          "available": true,
+          "allergens": []
+        },
+        {
+          "id": "bean-burrito",
+          "name": "Bean Burrito",
+          "description": "Bean and cheese burrito.",
+          "priceCents": 650,
+          "available": true,
+          "allergens": [
+            "milk",
+            "wheat"
+          ]
+        }
+      ]
+    },
+    "friday": {
+      "theme": "Asian Day",
+      "items": [
+        {
+          "id": "teriyaki-chicken",
+          "name": "Teriyaki Chicken",
+          "description": "Chicken with rice and teriyaki sauce.",
+          "priceCents": 775,
+          "available": true,
+          "allergens": [
+            "soy",
+            "wheat"
+          ]
+        },
+        {
+          "id": "vegetable-fried-rice",
+          "name": "Vegetable Fried Rice",
+          "description": "Rice with vegetables.",
+          "priceCents": 650,
+          "available": true,
+          "allergens": [
+            "soy"
+          ]
+        }
+      ]
+    }
+  },
+  "schools": {
+    "basis-phoenix": {
+      "name": "BASIS Phoenix",
+      "enabled": true,
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "holidays": [
+          {
+            "start": "2027-01-01",
+            "end": "2027-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "start": "2027-03-15",
+            "end": "2027-03-19",
+            "name": "Spring Break"
+          }
+        ],
+        "closedDates": [
+          {
+            "date": "2027-01-15",
+            "reason": "Teacher Workday"
+          },
+          {
+            "date": "2027-02-12",
+            "reason": "School Event"
+          }
+        ],
+        "ordering": {
+          "minAdvanceDays": 2,
+          "maxAdvanceDays": 30
+        }
+      },
+      "menuExceptions": {
+        "2027-01-04": {
+          "adjustedItems": [
+            {
+              "action": "remove",
+              "id": "chicken-gyro"
+            },
+            {
+              "action": "add",
+              "item": {
+                "id": "special-chicken-bowl",
+                "name": "Special Chicken Bowl",
+                "description": "Chicken with rice and vegetables.",
+                "priceCents": 800,
+                "available": true,
+                "allergens": []
+              }
+            }
+          ],
+          "reason": "Special menu adjustment"
+        },
+        "2027-01-11": {
+          "adjustedItems": [
+            {
+              "action": "remove",
+              "id": "greek-salad"
+            }
+          ],
+          "reason": "Ingredient shortage"
+        },
+        "2027-01-19": {
+          "adjustedItems": [
+            {
+              "action": "remove",
+              "id": "pasta-marinara"
+            },
+            {
+              "action": "remove",
+              "id": "cheese-pizza"
+            }
+          ],
+          "reason": "Kitchen equipment maintenance"
+        }
+      }
+    },
+    "demo-school-b": {
+      "name": "Demo School B",
+      "enabled": true,
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "holidays": [
+          {
+            "start": "2027-01-01",
+            "end": "2027-01-01",
+            "name": "New Year's Day"
+          }
+        ],
+        "closedDates": [
+          {
+            "date": "2027-01-22",
+            "reason": "School Staff Development Day"
+          }
+        ],
+        "ordering": { 
+          "cutoffDaysBefore": 1,
+          "cutoffTime": "18:00",
+          "cutoffDayType": "calendar",
+          "maxAdvanceDays": 30
+        }
+      },
+      "menuExceptions": {}
+    }
+  }
+}
