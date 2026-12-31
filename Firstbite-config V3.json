@@ -1,0 +1,392 @@
+{
+  "version": 3,
+  "timezone": "America/Phoenix",
+  "calendar": {
+    "2027-01-04": "greek",
+    "2027-01-05": "italian",
+    "2027-01-06": "american",
+    "2027-01-07": "mexican",
+    "2027-01-08": "asian"
+  },
+  "themes": {
+    "greek": {
+      "name": "Greek Day",
+      "page": "/greek-menu",
+      "items": [
+        "chicken-gyro",
+        "greek-salad"
+      ]
+    },
+    "italian": {
+      "name": "Italian Day",
+      "page": "/italian-menu",
+      "items": [
+        "pasta-marinara",
+        "cheese-pizza"
+      ]
+    },
+    "american": {
+      "name": "American Day",
+      "page": "/american-menu",
+      "items": [
+        "chicken-sandwich",
+        "mac-and-cheese"
+      ]
+    },
+    "mexican": {
+      "name": "Mexican Day",
+      "page": "/mexican-menu",
+      "items": [
+        "chicken-tacos",
+        "bean-burrito"
+      ]
+    },
+    "asian": {
+      "name": "Asian Day",
+      "page": "/asian-menu",
+      "items": [
+        "teriyaki-chicken",
+        "vegetable-fried-rice"
+      ]
+    }
+  },
+  "schools": {
+    "basis-phoenix": {
+      "name": "BASIS Phoenix",
+      "enabled": true,
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "holidays": [
+          {
+            "start": "2027-01-01",
+            "end": "2027-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "start": "2027-03-15",
+            "end": "2027-03-19",
+            "name": "Spring Break"
+          }
+        ],
+        "closedDates": [
+          {
+            "date": "2027-01-15",
+            "reason": "Teacher Workday"
+          },
+          {
+            "date": "2027-02-12",
+            "reason": "School Event"
+          }
+        ],
+        "ordering": {
+          "minAdvanceDays": 2,
+          "maxAdvanceDays": 30
+        }
+      },
+      "menuExceptions": {
+        "2027-01-04": {
+          "adjustedItems": [
+            {
+              "action": "remove",
+              "id": "chicken-gyro",
+              "reason": ""
+            },
+            {
+              "action": "add",
+              "id": "special-chicken-bowl",
+              "reason": ""
+            }
+          ],
+          "note": "Today's menu has been adjusted."
+        },
+        "2027-01-11": {
+          "adjustedItems": [
+            {
+              "action": "remove",
+              "id": "greek-salad",
+              "reason": ""
+            }
+          ],
+          "note": ""
+        },
+        "2027-01-19": {
+          "adjustedItems": [
+            {
+              "action": "remove",
+              "id": "pasta-marinara",
+              "reason": ""
+            },
+            {
+              "action": "remove",
+              "id": "cheese-pizza",
+              "reason": ""
+            }
+          ],
+          "note": "Today's menu is unavailable due to ingredient shortages."
+        }
+      }
+    },
+    "christian-academy": {
+      "name": "Christian Academy",
+      "enabled": true,
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "holidays": [
+          {
+            "start": "2026-12-21",
+            "end": "2027-01-01",
+            "name": "Winter Break"
+          }
+        ],
+        "closedDates": [
+          {
+          }
+        ],
+        "ordering": {
+          "cutoffDaysBefore": 1,
+          "cutoffTime": "18:00",
+          "cutoffDayType": "calendar",
+          "maxAdvanceDays": 30
+        }
+      },
+      "menuExceptions": {}
+    }
+  },
+  "currency": "USD",
+  "products": {
+    "chicken-gyro": {
+      "name": "Chicken Gyro",
+      "description": "Grilled chicken in pita bread.",
+      "enabled": true,
+      "allergens": [
+        "wheat"
+      ],
+      "variants": {
+        "categories": [],
+        "combinations": [
+          {
+            "id": "default",
+            "options": {},
+            "priceCents": 750,
+            "enabled": true
+          }
+        ]
+      }
+    },
+    "greek-salad": {
+      "name": "Greek Salad",
+      "description": "Vegetables with feta cheese.",
+      "enabled": true,
+      "allergens": [
+        "milk"
+      ],
+      "variants": {
+        "categories": [],
+        "combinations": [
+          {
+            "id": "default",
+            "options": {},
+            "priceCents": 650,
+            "enabled": true
+          }
+        ]
+      }
+    },
+    "pasta-marinara": {
+      "name": "Pasta Marinara",
+      "description": "Pasta with tomato sauce.",
+      "enabled": true,
+      "allergens": [
+        "wheat"
+      ],
+      "variants": {
+        "categories": [],
+        "combinations": [
+          {
+            "id": "default",
+            "options": {},
+            "priceCents": 700,
+            "enabled": true
+          }
+        ]
+      }
+    },
+    "cheese-pizza": {
+      "name": "Cheese Pizza",
+      "description": "Classic cheese pizza.",
+      "enabled": true,
+      "allergens": [
+        "milk",
+        "wheat"
+      ],
+      "variants": {
+        "categories": [],
+        "combinations": [
+          {
+            "id": "default",
+            "options": {},
+            "priceCents": 725,
+            "enabled": true
+          }
+        ]
+      }
+    },
+    "chicken-sandwich": {
+      "name": "Chicken Sandwich",
+      "description": "Grilled chicken sandwich.",
+      "enabled": true,
+      "allergens": [
+        "wheat"
+      ],
+      "variants": {
+        "categories": [],
+        "combinations": [
+          {
+            "id": "default",
+            "options": {},
+            "priceCents": 750,
+            "enabled": true
+          }
+        ]
+      }
+    },
+    "mac-and-cheese": {
+      "name": "Mac and Cheese",
+      "description": "Macaroni with cheese sauce.",
+      "enabled": true,
+      "allergens": [
+        "milk",
+        "wheat"
+      ],
+      "variants": {
+        "categories": [],
+        "combinations": [
+          {
+            "id": "default",
+            "options": {},
+            "priceCents": 675,
+            "enabled": true
+          }
+        ]
+      }
+    },
+    "chicken-tacos": {
+      "name": "Chicken Tacos",
+      "description": "Chicken tacos with vegetables.",
+      "enabled": true,
+      "allergens": [],
+      "variants": {
+        "categories": [],
+        "combinations": [
+          {
+            "id": "default",
+            "options": {},
+            "priceCents": 750,
+            "enabled": true
+          }
+        ]
+      }
+    },
+    "bean-burrito": {
+      "name": "Bean Burrito",
+      "description": "Bean and cheese burrito.",
+      "enabled": true,
+      "allergens": [
+        "milk",
+        "wheat"
+      ],
+      "variants": {
+        "categories": [],
+        "combinations": [
+          {
+            "id": "default",
+            "options": {},
+            "priceCents": 650,
+            "enabled": true
+          }
+        ]
+      }
+    },
+    "teriyaki-chicken": {
+      "name": "Teriyaki Chicken",
+      "description": "Chicken with rice and teriyaki sauce.",
+      "enabled": true,
+      "allergens": [
+        "soy",
+        "wheat"
+      ],
+      "variants": {
+        "categories": [],
+        "combinations": [
+          {
+            "id": "default",
+            "options": {},
+            "priceCents": 775,
+            "enabled": true
+          }
+        ]
+      }
+    },
+    "vegetable-fried-rice": {
+      "name": "Vegetable Fried Rice",
+      "description": "Rice with vegetables.",
+      "enabled": true,
+      "allergens": [
+        "soy"
+      ],
+      "variants": {
+        "categories": [],
+        "combinations": [
+          {
+            "id": "default",
+            "options": {},
+            "priceCents": 650,
+            "enabled": true
+          }
+        ]
+      }
+    },
+    "special-chicken-bowl": {
+      "name": "Special Chicken Bowl",
+      "description": "Chicken with rice and vegetables.",
+      "enabled": true,
+      "allergens": [],
+      "variants": {
+        "categories": [],
+        "combinations": [
+          {
+            "id": "default",
+            "options": {},
+            "priceCents": 800,
+            "enabled": true
+          }
+        ]
+      }
+    }
+  },
+  "addons": {
+    "seasonal-fruit": {
+      "name": "Seasonal Fruit",
+      "description": "Optional seasonal fruit.",
+      "priceCents": 100,
+      "enabled": true
+    },
+    "chips": {
+      "name": "Chips",
+      "description": "Optional chips.",
+      "priceCents": 50,
+      "enabled": true
+    }
+  }
+}
